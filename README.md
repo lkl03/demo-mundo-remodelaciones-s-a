@@ -1,2 +1,7 @@
-# demo-mundo-remodelaciones-s-a
-Demo web para Mundo Remodelaciones S.A — diseñada por eterlab.
+# Mundo Remodelaciones S.A
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
